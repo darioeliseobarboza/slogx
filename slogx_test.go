@@ -1,4 +1,4 @@
-package logdeb
+package slogx
 
 import (
 	"encoding/json"

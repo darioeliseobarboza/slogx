@@ -1,3 +1,3 @@
-module github.com/DarioEB/logdeb
+module github.com/darioeliseobarboza/slogx
 
-go 1.26.1
+go 1.26.4

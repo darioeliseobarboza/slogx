@@ -1,4 +1,4 @@
-name: Test logdeb package
+name: Test slogx package
 
 on:
     push:
@@ -14,7 +14,7 @@ jobs:
             - name: Setup Go
               uses: actions/setup-go@v6
               with:
-                go-version: 1.26.1
+                go-version: 1.26.4
             - name: Install go dependencies
               run: go mod tidy
             - name: Run test

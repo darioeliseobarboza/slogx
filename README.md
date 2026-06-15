@@ -1,18 +1,18 @@
-# logdeb
+# slogx
 
-[![Test](https://github.com/DarioEB/logdeb/actions/workflows/testing.yml/badge.svg)](https://github.com/DarioEB/logdeb/actions/workflows/testing.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/DarioEB/logdeb.svg)](https://pkg.go.dev/github.com/DarioEB/logdeb)
+[![Test](https://github.com/darioeliseobarboza/slogx/actions/workflows/testing.yml/badge.svg)](https://github.com/darioeliseobarboza/slogx/actions/workflows/testing.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/darioeliseobarboza/slogx.svg)](https://pkg.go.dev/github.com/darioeliseobarboza/slogx)
 
 A simple multi-level logger for Go that writes to both console and JSON files. Each log level can be independently enabled and writes to its own file.
 
 ## Requirements
 
-- Go 1.21+ (uses `log/slog` from standard library)
+- Go 1.26+ (uses `log/slog` from standard library)
 
 ## Installation
 
 ```bash
-go get github.com/DarioEB/logdeb
+go get github.com/darioeliseobarboza/slogx
 ```
 
 ## Usage
@@ -22,10 +22,10 @@ go get github.com/DarioEB/logdeb
 ```go
 package main
 
-import "github.com/DarioEB/logdeb"
+import "github.com/darioeliseobarboza/slogx"
 
 func main() {
-    logger, err := logdeb.New(logdeb.DefaultConfig())
+    logger, err := slogx.New(slogx.DefaultConfig())
     if err != nil {
         panic(err)
     }
@@ -41,7 +41,7 @@ func main() {
 ### Custom configuration
 
 ```go
-logger, err := logdeb.New(logdeb.Config{
+logger, err := slogx.New(slogx.Config{
     Dir:          "my_logs",    // Log directory (created if not exists)
     InfoEnabled:  true,         // Enable info.log
     ErrorEnabled: true,         // Enable error.log
